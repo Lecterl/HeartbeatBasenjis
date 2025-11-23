@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import puppyImage from "@assets/generated_images/basenji_puppies_in_a_basket.png";
+import puppyImage from "@assets/generated_images/red_and_tri-colored_basenji_puppies_in_a_basket.png";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
