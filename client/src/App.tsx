@@ -8,12 +8,14 @@ import Home from "@/pages/home";
 import Racing from "@/pages/racing";
 import DogsPage from "@/pages/dogs";
 import Questionnaire from "@/pages/questionnaire";
+import Sports from "@/pages/sports";
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/racing" component={Racing} />
+      <Route path="/sports" component={Sports} />
       <Route path="/dogs" component={DogsPage} />
       <Route path="/questionnaire" component={Questionnaire} />
       <Route component={NotFound} />
