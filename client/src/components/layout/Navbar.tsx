@@ -18,10 +18,11 @@ export default function Navbar() {
 
   const navLinks = [
     { name: "Home", href: "/" },
-    { name: "About Us", href: "#about" },
-    { name: "Puppies", href: "#puppies" },
-    { name: "Our Dogs", href: "#dogs" },
-    { name: "Contact", href: "#contact" },
+    { name: "About Us", href: "/#about" },
+    { name: "Puppies", href: "/#puppies" },
+    { name: "Our Dogs", href: "/#dogs" },
+    { name: "Racing", href: "/racing" },
+    { name: "Contact", href: "/#contact" },
   ];
 
   return (
