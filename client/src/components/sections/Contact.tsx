@@ -26,15 +26,19 @@ export default function Contact() {
               <div className="p-6 bg-white rounded-xl shadow-sm border border-border">
                 <h3 className="font-bold text-lg mb-2">General Inquiries</h3>
                 <p className="text-muted-foreground">For questions about the breed or our kennel.</p>
-                <a href="mailto:hello@heartbeatbasenjis.com" className="text-primary font-medium hover:underline mt-2 block">
-                  hello@heartbeatbasenjis.com
+                <a href="mailto:Heartbeatbasenjis@gmail.com" className="text-primary font-medium hover:underline mt-2 block">
+                  Heartbeatbasenjis@gmail.com
+                </a>
+                <a href="tel:613-329-1998" className="text-primary font-medium hover:underline mt-1 block">
+                  613-329-1998
                 </a>
               </div>
               
               <div className="p-6 bg-white rounded-xl shadow-sm border border-border">
                 <h3 className="font-bold text-lg mb-2">Location</h3>
                 <p className="text-muted-foreground">
-                  We are located in the beautiful Pacific Northwest, just outside of Portland, Oregon.
+                  509 Dewey Road<br/>
+                  Stone Mills, Ontario, K0K 3N0<br/>
                   Visits are by appointment only.
                 </p>
               </div>

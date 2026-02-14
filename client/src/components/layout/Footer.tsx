@@ -31,24 +31,21 @@ export default function Footer() {
             <ul className="space-y-4">
               <li className="flex items-center gap-3">
                 <MapPin className="w-5 h-5 opacity-70" />
-                <span>Portland, Oregon</span>
+                <span>509 Dewey Road, Stone Mills, Ontario, K0K 3N0</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 opacity-70" />
-                <a href="mailto:hello@heartbeatbasenjis.com" className="hover:text-white transition-colors">
-                  hello@heartbeatbasenjis.com
+                <a href="mailto:Heartbeatbasenjis@gmail.com" className="hover:text-white transition-colors">
+                  Heartbeatbasenjis@gmail.com
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 opacity-70" />
-                <span>(555) 123-4567</span>
+                <span>613-329-1998</span>
               </li>
             </ul>
             <div className="flex gap-4 mt-6">
-              <a href="#" className="bg-white/10 p-2 rounded-full hover:bg-white/20 transition-colors">
-                <Instagram className="w-5 h-5" />
-              </a>
-              <a href="#" className="bg-white/10 p-2 rounded-full hover:bg-white/20 transition-colors">
+              <a href="https://www.facebook.com/heartbeat.basenji" target="_blank" rel="noopener noreferrer" className="bg-white/10 p-2 rounded-full hover:bg-white/20 transition-colors">
                 <Facebook className="w-5 h-5" />
               </a>
             </div>
