@@ -51,7 +51,7 @@ export default function Puppies() {
                 <div className="space-y-3 mb-8">
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-5 h-5 text-primary" />
-                    <span className="text-sm font-medium">AKC Registered</span>
+                    <span className="text-sm font-medium">CKC Registered</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-5 h-5 text-primary" />

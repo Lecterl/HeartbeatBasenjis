@@ -50,7 +50,7 @@ export default function About() {
             <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
               We breed for health, temperament, and conformation. Every puppy is raised in our home, 
               socialized from day one, and loved as our own until they find their forever families.
-              We are proud members of the Basenji Club of America.
+              We are proud members of the Basenji Club of Canada.
             </p>
             
             <div className="grid grid-cols-2 gap-8 border-t border-border pt-8">
@@ -67,7 +67,7 @@ export default function About() {
                 <p className="font-medium text-foreground text-sm uppercase tracking-wider">Health Tested</p>
               </div>
               <div>
-                <h3 className="text-3xl font-serif font-bold text-primary mb-1">AKC</h3>
+                <h3 className="text-3xl font-serif font-bold text-primary mb-1">CKC</h3>
                 <p className="font-medium text-foreground text-sm uppercase tracking-wider">Registered</p>
               </div>
             </div>

@@ -24,6 +24,12 @@ export default function Footer() {
               <li><a href="#puppies" className="hover:text-white transition-colors">Available Puppies</a></li>
               <li><a href="#dogs" className="hover:text-white transition-colors">Our Dogs</a></li>
             </ul>
+            
+            <h3 className="text-lg font-bold mt-6 mb-4">Affiliations</h3>
+            <ul className="space-y-2">
+              <li><a href="https://www.ckc.ca/en" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Canadian Kennel Club</a></li>
+              <li><a href="http://www.basenjiclubofcanada.com/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Basenji Club of Canada</a></li>
+            </ul>
           </div>
 
           <div>
