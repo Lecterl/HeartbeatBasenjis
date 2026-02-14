@@ -20,7 +20,7 @@ export default function Navbar() {
     { name: "Home", href: "/" },
     { name: "About Us", href: "/#about" },
     { name: "Puppies", href: "/#puppies" },
-    { name: "Our Dogs", href: "/#dogs" },
+    { name: "Our Dogs", href: "/dogs" },
     { name: "Racing", href: "/racing" },
     { name: "Contact", href: "/#contact" },
   ];
