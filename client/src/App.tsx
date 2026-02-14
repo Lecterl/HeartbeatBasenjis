@@ -7,6 +7,7 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import Racing from "@/pages/racing";
 import DogsPage from "@/pages/dogs";
+import Questionnaire from "@/pages/questionnaire";
 
 function Router() {
   return (
@@ -14,6 +15,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/racing" component={Racing} />
       <Route path="/dogs" component={DogsPage} />
+      <Route path="/questionnaire" component={Questionnaire} />
       <Route component={NotFound} />
     </Switch>
   );

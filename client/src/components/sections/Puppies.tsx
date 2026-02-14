@@ -62,8 +62,8 @@ export default function Puppies() {
                     <span className="text-sm font-medium">Health Guarantee</span>
                   </div>
                 </div>
-                <Button className="w-full py-6 text-lg">
-                  Inquire About This Litter
+                <Button asChild className="w-full py-6 text-lg">
+                  <a href="/questionnaire">Inquire About This Litter</a>
                 </Button>
               </CardContent>
             </Card>
@@ -104,8 +104,8 @@ export default function Puppies() {
                 </div>
               </div>
               
-              <Button variant="link" className="mt-8 self-start p-0 text-primary font-bold text-lg group z-10">
-                Start Application <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
+              <Button asChild variant="link" className="mt-8 self-start p-0 text-primary font-bold text-lg group z-10">
+                <a href="/questionnaire">Start Application <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" /></a>
               </Button>
             </div>
           </motion.div>
