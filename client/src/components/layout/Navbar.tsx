@@ -1,8 +1,9 @@
 import { Link } from "wouter";
-import { Heart, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import logo from "@assets/Logo-Colour_1771103265324.png";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -27,19 +28,14 @@ export default function Navbar() {
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? "bg-background/90 backdrop-blur-md shadow-sm py-4"
-          : "bg-transparent py-6"
+          ? "bg-background/95 backdrop-blur-md shadow-sm py-2"
+          : "bg-transparent py-4"
       }`}
     >
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
         <Link href="/">
           <a className="flex items-center gap-2 group">
-            <div className="bg-primary text-primary-foreground p-2 rounded-full transition-transform group-hover:scale-110">
-              <Heart className="w-5 h-5 fill-current" />
-            </div>
-            <span className={`text-xl md:text-2xl font-serif font-bold tracking-tight ${isScrolled ? "text-foreground" : "text-white"}`}>
-              Heartbeat Basenjis
-            </span>
+            <img src={logo} alt="Heartbeat Basenjis" className="h-16 w-auto transition-transform group-hover:scale-105" />
           </a>
         </Link>
 
@@ -49,8 +45,10 @@ export default function Navbar() {
             <a
               key={link.name}
               href={link.href}
-              className={`text-sm font-medium transition-colors hover:text-primary ${
-                isScrolled ? "text-foreground" : "text-white/90 hover:text-white"
+              className={`text-sm font-medium transition-colors font-serif tracking-wide ${
+                isScrolled 
+                  ? "text-foreground hover:text-primary" 
+                  : "text-white hover:text-primary-foreground drop-shadow-md"
               }`}
             >
               {link.name}
@@ -59,7 +57,7 @@ export default function Navbar() {
           <Button 
             variant={isScrolled ? "default" : "secondary"}
             size="sm"
-            className="font-bold"
+            className="font-bold shadow-lg"
           >
             Waitlist
           </Button>
@@ -79,7 +77,7 @@ export default function Navbar() {
                   <a
                     key={link.name}
                     href={link.href}
-                    className="text-lg font-medium hover:text-primary transition-colors"
+                    className="text-lg font-medium hover:text-primary transition-colors font-serif"
                   >
                     {link.name}
                   </a>

@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import aboutImage from "@assets/generated_images/proud_basenji_dog_portrait.png";
+import aboutImage from "@assets/Mo_2_1771103549173.jpg";
 import { Badge } from "@/components/ui/badge";
 
 export default function About() {
@@ -13,16 +13,19 @@ export default function About() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="relative"
+            className="relative pl-8 pb-8"
           >
-            <div className="aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl">
+            <div className="absolute inset-0 bg-secondary/10 rounded-2xl transform translate-x-4 translate-y-4 -z-10" />
+            <div className="absolute top-0 left-0 w-24 h-24 border-l-4 border-t-4 border-primary/30 rounded-tl-3xl -z-10" />
+            
+            <div className="aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl relative z-10">
               <img 
                 src={aboutImage} 
-                alt="Proud Basenji" 
+                alt="Proud Basenji Handler" 
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
               />
             </div>
-            <div className="absolute -bottom-8 -right-8 bg-card p-8 rounded-xl shadow-xl max-w-xs hidden md:block">
+            <div className="absolute -bottom-4 -right-4 bg-card p-6 rounded-xl shadow-xl max-w-xs hidden md:block z-20 border border-primary/10">
               <p className="font-serif text-xl italic text-primary mb-2">"A house is not a home without a Basenji."</p>
               <p className="text-sm text-muted-foreground font-bold">- Our Philosophy</p>
             </div>
@@ -50,22 +53,22 @@ export default function About() {
               We are proud members of the Basenji Club of America.
             </p>
             
-            <div className="grid grid-cols-2 gap-8">
+            <div className="grid grid-cols-2 gap-8 border-t border-border pt-8">
               <div>
-                <h3 className="text-3xl font-serif font-bold text-primary mb-2">10+</h3>
-                <p className="font-medium text-foreground">Years Experience</p>
+                <h3 className="text-3xl font-serif font-bold text-primary mb-1">10+</h3>
+                <p className="font-medium text-foreground text-sm uppercase tracking-wider">Years Experience</p>
               </div>
               <div>
-                <h3 className="text-3xl font-serif font-bold text-primary mb-2">50+</h3>
-                <p className="font-medium text-foreground">Happy Families</p>
+                <h3 className="text-3xl font-serif font-bold text-primary mb-1">50+</h3>
+                <p className="font-medium text-foreground text-sm uppercase tracking-wider">Happy Families</p>
               </div>
               <div>
-                <h3 className="text-3xl font-serif font-bold text-primary mb-2">100%</h3>
-                <p className="font-medium text-foreground">Health Tested</p>
+                <h3 className="text-3xl font-serif font-bold text-primary mb-1">100%</h3>
+                <p className="font-medium text-foreground text-sm uppercase tracking-wider">Health Tested</p>
               </div>
               <div>
-                <h3 className="text-3xl font-serif font-bold text-primary mb-2">AKC</h3>
-                <p className="font-medium text-foreground">Registered</p>
+                <h3 className="text-3xl font-serif font-bold text-primary mb-1">AKC</h3>
+                <p className="font-medium text-foreground text-sm uppercase tracking-wider">Registered</p>
               </div>
             </div>
           </motion.div>

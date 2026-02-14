@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import puppyImage from "@assets/generated_images/red_and_tri-colored_basenji_puppies_in_a_basket.png";
+import puppyImage from "@assets/Basket_2_1771103549171.jpg";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
@@ -27,7 +27,7 @@ export default function Puppies() {
             transition={{ duration: 0.5 }}
           >
             <Card className="h-full overflow-hidden border-none shadow-xl bg-card group">
-              <div className="relative h-80 overflow-hidden">
+              <div className="relative h-96 overflow-hidden">
                 <img 
                   src={puppyImage} 
                   alt="Basenji Puppies" 
@@ -77,32 +77,34 @@ export default function Puppies() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="flex flex-col justify-center"
           >
-            <div className="bg-primary/5 p-10 rounded-3xl border border-primary/10 h-full flex flex-col justify-center">
-              <h3 className="text-3xl font-serif font-bold mb-6">The Adoption Process</h3>
-              <div className="space-y-8 relative before:absolute before:left-4 before:top-2 before:bottom-2 before:w-0.5 before:bg-primary/20 pl-12">
+            <div className="bg-primary/5 p-10 rounded-3xl border border-primary/10 h-full flex flex-col justify-center relative overflow-hidden">
+              <div className="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
+              
+              <h3 className="text-3xl font-serif font-bold mb-6 relative z-10">The Adoption Process</h3>
+              <div className="space-y-8 relative before:absolute before:left-4 before:top-2 before:bottom-2 before:w-0.5 before:bg-primary/20 pl-12 z-10">
                 <div className="relative">
-                  <div className="absolute -left-[3.25rem] bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">1</div>
+                  <div className="absolute -left-[3.25rem] bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm shadow-md">1</div>
                   <h4 className="font-bold text-lg mb-1">Application</h4>
                   <p className="text-muted-foreground text-sm">Fill out our detailed questionnaire so we can get to know you.</p>
                 </div>
                 <div className="relative">
-                  <div className="absolute -left-[3.25rem] bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">2</div>
+                  <div className="absolute -left-[3.25rem] bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm shadow-md">2</div>
                   <h4 className="font-bold text-lg mb-1">Phone Interview</h4>
                   <p className="text-muted-foreground text-sm">A friendly chat to discuss the breed's unique traits and your lifestyle.</p>
                 </div>
                 <div className="relative">
-                  <div className="absolute -left-[3.25rem] bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">3</div>
+                  <div className="absolute -left-[3.25rem] bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm shadow-md">3</div>
                   <h4 className="font-bold text-lg mb-1">Deposit & Waitlist</h4>
                   <p className="text-muted-foreground text-sm">Secure your spot for our upcoming litters.</p>
                 </div>
                 <div className="relative">
-                  <div className="absolute -left-[3.25rem] bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">4</div>
+                  <div className="absolute -left-[3.25rem] bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm shadow-md">4</div>
                   <h4 className="font-bold text-lg mb-1">Puppy Selection</h4>
                   <p className="text-muted-foreground text-sm">We match puppies to families based on temperament and lifestyle.</p>
                 </div>
               </div>
               
-              <Button variant="link" className="mt-8 self-start p-0 text-primary font-bold text-lg group">
+              <Button variant="link" className="mt-8 self-start p-0 text-primary font-bold text-lg group z-10">
                 Start Application <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </Button>
             </div>

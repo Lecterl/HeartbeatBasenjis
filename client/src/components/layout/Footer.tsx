@@ -1,4 +1,5 @@
-import { Heart, Instagram, Facebook, Mail, MapPin, Phone } from "lucide-react";
+import { Instagram, Facebook, Mail, MapPin, Phone } from "lucide-react";
+import logo from "@assets/Logo-Colour_1771103265324.png";
 
 export default function Footer() {
   return (
@@ -7,10 +8,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <div className="bg-primary text-primary-foreground p-2 rounded-full">
-                <Heart className="w-5 h-5 fill-current" />
-              </div>
-              <span className="text-2xl font-serif font-bold">Heartbeat Basenjis</span>
+              <img src={logo} alt="Heartbeat Basenjis" className="h-16 w-auto brightness-0 invert opacity-90" />
             </div>
             <p className="text-secondary-foreground/80 leading-relaxed max-w-sm">
               Breeding happy, healthy, and beautiful Basenjis with love and dedication. 
