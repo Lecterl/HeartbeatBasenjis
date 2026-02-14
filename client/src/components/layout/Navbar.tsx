@@ -36,9 +36,9 @@ export default function Navbar() {
     >
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
         <Link href="/">
-          <a className="flex items-center gap-2 group">
+          <div className="flex items-center gap-2 group cursor-pointer">
             <img src={logo} alt="Heartbeat Basenjis" className="h-16 w-auto transition-transform group-hover:scale-105" />
-          </a>
+          </div>
         </Link>
 
         {/* Desktop Nav */}

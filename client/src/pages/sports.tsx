@@ -4,10 +4,10 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { CheckCircle2, Trophy, Timer, Flag, Waves, Search, Rat } from "lucide-react";
 
-import agilityImg from "@assets/images/agility.jpg";
-import scentImg from "@assets/images/scent-work.jpg";
-import barnImg from "@assets/images/barn-hunt.jpg";
-import waterImg from "@assets/images/dock-diving.jpg";
+import agilityImg from "@/assets/images/agility.jpg";
+import scentImg from "@/assets/images/scent-work.jpg";
+import barnImg from "@/assets/images/barn-hunt.jpg";
+import waterImg from "@/assets/images/dock-diving.jpg";
 
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
