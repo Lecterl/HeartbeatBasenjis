@@ -99,7 +99,7 @@ export default function OurDogs() {
                         <img
                           src={dog.image}
                           alt={dog.name}
-                          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                          className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 ${dog.name === "Clementine" ? "brightness-110 contrast-105 saturate-105" : ""}`}
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
                           <p className="text-white text-sm font-medium">{dog.desc}</p>
